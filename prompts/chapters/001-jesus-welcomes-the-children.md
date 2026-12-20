@@ -1,51 +1,44 @@
 # Chapter 001 — Image prompts
 
-**Use:** create one image per numbered page. Model text should not be embedded in the image. Suggested ratio: 16:9. Keep the Jesus character lock identical in every scene. Add the full Visual Style Bible prompt rules to each generation request.
+**Use:** create one separate, text-free 16:9 image per numbered page. Keep the approved African/Nigerian character locks identical throughout. All biblical scenes remain set in first-century Judea; the African/Nigerian appearance is an intentional visual interpretation for Nigerian children, not a claim about historical ethnicity. Add the full Visual Style Bible rules to every prompt.
+
+## Character continuity lock
+Jesus: Black/African man, around 30, deep warm brown skin, natural dark curls, neat full beard, expressive dark-brown eyes, cream linen tunic, muted terracotta mantle with restrained woven edging, leather sandals.
+Recurring children: a lively boy with short natural coils in a muted rust tunic; a younger child with soft curls in a cream tunic; a girl with neat braids/twists and a simple muted patterned wrap or headband. Nigerian/West African facial features and natural variation in brown skin tones. Keep these designs stable.
+Caregivers and disciples: Black/African adults with West African features, natural hair or simple head coverings, simple historically inspired linen/wool garments. No modern Nigerian clothing in biblical scenes.
 
 ## 01 — Cover: a warm welcome
-
-Jesus, consistent character lock: first-century Jewish man from Judea, around 30, olive-brown skin, dark wavy shoulder-length hair, short neat beard, warm brown eyes, undyed linen tunic, muted earth-tone mantle, leather sandals. He sits or kneels at a child's eye level in a sunlit village courtyard, smiling gently as three children approach with curiosity. A parent stands nearby. Warm limestone wall, olive tree leaves, woven basket. Medium-wide shot. Keep the upper-left quarter calm and uncluttered for the title. Premium hand-painted gouache picture-book art, subtle paper texture, warm natural light, 16:9 landscape. No text, letters, numbers, modern objects, logos or watermark.
+Jesus sits at child height in a sunny first-century Judean courtyard, smiling gently as three Nigerian/West African children approach. A caregiver stands nearby. Limestone wall, olive branches, woven basket and clay jars. Medium-wide shot; preserve generous calm space in the upper-left for editable title text. Warm watercolor/gouache, subtle paper grain, cream/honey/olive/terracotta/muted teal palette. One image, no text or modern objects.
 
 ## 02 — I wonder…
-
-A quiet close-medium scene of a young child holding a caregiver's hand and looking toward a welcoming gathering in a sunlit first-century courtyard. The child's face shows curious anticipation, not fear. Compose the child to the right; leave broad clean negative space on the left for editable text. Warm gouache storybook illustration, subtle paper grain, cream/olive/terracotta palette, 16:9. No text or modern objects.
+A Nigerian/West African preschool child in a simple ancient tunic holds a caregiver's hand and looks with curious anticipation toward a welcoming gathering in a first-century courtyard. Child to the right, broad quiet negative space on the left. Gentle, curious expression, not fear. No text.
 
 ## 03 — A busy day
-
-Jesus teaches a small group in an open courtyard. He is the consistent Jesus character. Several adults listen with calm attention; a few families approach from the background with children of varied ages. Woven mats, limestone architecture, olive branches, everyday first-century clothing. Medium-wide establishing view; clear focal group; reserve the left third as a quiet wall-and-sky area for text. Warm, welcoming gouache storybook style, 16:9. No text.
+Jesus, using the approved African character lock, teaches a small group in an open first-century courtyard. African adults listen calmly; Nigerian/West African families approach in the background with children of varied ages. Woven mats, limestone architecture, olive branches and clay jars. Medium-wide establishing view; reserve the left third as quiet wall-and-sky space. No text.
 
 ## 04 — Someone says, “Not now”
-
-Two disciples stand gently across the path, trying to hold the crowd back with open hands, while a parent and child pause. No aggression, no angry faces, no crying. Jesus is visible farther back, noticing what is happening. Balanced wide composition; keep the left third simple for text. The scene should communicate a mistaken attempt to manage the crowd, not danger. Warm, emotionally safe gouache illustration, 16:9. No text.
+Two African disciples stand gently across a courtyard path, asking a Nigerian caregiver and children to wait with open hands. Jesus is visible farther back, noticing what is happening. No aggression, angry faces or crying. The disciples are ordinary people making a mistaken choice, not villains. Wide composition with clear left-side text space. No text.
 
 ## 05 — Jesus notices
-
-Jesus turns toward the children with a clear expression of concern and welcome. One hand is gently extended in invitation. The children and caregiver are visible in the foreground. Medium shot; Jesus on the right, clean sunlit stone wall on the left for text. Consistent historical character design, soft natural light, rich but restrained gouache texture, 16:9. No text.
+Jesus turns toward the Nigerian children and caregiver with a clear expression of concern and welcome. One hand is gently extended. Jesus is the main focal point on the right; the children and caregiver are visible in the foreground. Keep a calm sunlit stone-wall area on the left for editable text. No text.
 
 ## 06 — Come close
-
-Jesus sits among the children and gently blesses them, one child beside him and another leaning close only by their own choice. Parents watch nearby. The scene is peaceful and respectful; no child is forced into physical contact. Medium-wide view, warm late-afternoon light, open space to the left for text. Consistent Jesus, first-century Judea, hand-painted gouache, 16:9. No text.
+Jesus sits among the Nigerian children and blesses them, with one child beside him and another leaning close only by their own choice. Caregivers watch nearby. Peaceful and respectful; no child is forced into physical contact. Medium-wide view, warm late-afternoon light and open left-side text space. No text.
 
 ## 07 — What Jesus shows us
-
-A symbolic, emotionally warm scene: Jesus at child height, surrounded by children who are listening, smiling or quietly observing. The composition feels open and inclusive, with a simple background and plenty of cream-coloured negative space for a large editable sentence. Wide shot, soft golden light, subtle paper texture, 16:9. No text.
+Jesus at child height, surrounded by Nigerian children who listen, smile or quietly observe. Open, inclusive composition with generous cream-coloured negative space for a large editable sentence. Warm natural light. No text.
 
 ## 08 — Remember with your body
-
-A clean, simple illustration of a child standing with arms open wide and a small heart-shaped motif beside them, against a warm cream background with minimal decoration. Child's expression is peaceful and joyful. Keep the left half especially uncluttered for the words “OPEN ARMS.” This is a modern application image, not a biblical scene. Premium gouache picture-book style, 16:9. No text or lettering.
+A Nigerian preschool child stands with arms open wide and one hand near the heart, against a warm cream background with a small heart motif. Peaceful, joyful expression. Modern application image, not a biblical scene. Keep left half uncluttered for editable words “OPEN ARMS.” No text in image.
 
 ## 09 — Try it tomorrow
-
-A contemporary everyday scene: two preschool children in a safe, bright playroom. One child makes room on a play mat and gestures kindly for the other to join. A trusted adult is nearby. Inclusive, gentle, ordinary clothing, simple toys, warm expressions. Compose the children to the right; reserve left third for text. Clearly contemporary, distinct from biblical scenes. Gouache storybook style, 16:9. No text.
+A contemporary Nigerian playroom or preschool setting. Two Nigerian preschool children; one makes room on a play mat and invites the other to join. A trusted caregiver is nearby. Warm, ordinary and inclusive; no child is required to share a special personal item. Compose children to the right and reserve left third for text. Clearly modern Nigeria, no stereotypes. No text.
 
 ## 10 — Talk together
-
-A calm parent-and-child bedtime reading scene in a comfortable modern home. The adult listens attentively at the child's eye level; both look at an open picture book with blank pages, no visible text. Warm bedside light, calm safe atmosphere, simple background and left-side negative space for questions. Gouache picture-book style, 16:9. No text.
+A Nigerian parent or caregiver and child share a calm bedtime reading moment in a comfortable contemporary home. The adult listens at the child's eye level; the open picture book has blank pages with no visible writing. Warm bedside light, simple authentic home details and left-side negative space. No text.
 
 ## 11 — Tiny prayer
-
-A quiet, gentle bedtime scene of a child sitting beside a caregiver with hands resting comfortably, eyes open or gently lowered, sharing a calm moment. No exaggerated religious symbols. Warm window light, cream and muted teal palette, strong simple shapes, left-side negative space for the prayer. Modern setting, gouache illustration, 16:9. No text.
+A Nigerian child sits beside a trusted caregiver in a calm contemporary bedtime moment. Hands rest comfortably; eyes may be open or gently lowered. No forced prayer posture and no exaggerated religious symbols. Warm window or bedside light, cream and muted teal palette, left-side negative space. No text.
 
 ## 12 — Parent note
-
-A simple editorial still life: an open Bible with blank, unlettered pages, a small olive branch, woven cloth and a warm lamp on a wooden table. The pages must have no legible writing or symbols. Calm premium gouache art, 16:9 landscape, broad negative space around the objects for editable parent notes. No text or watermark.
+A calm editorial still life: an open Bible with blank, unlettered pages, a small olive branch, woven cloth and a warm lamp on a wooden table. The pages must have no legible writing or symbols. Premium watercolor/gouache, 16:9, broad negative space for editable parent notes. No text or watermark.
